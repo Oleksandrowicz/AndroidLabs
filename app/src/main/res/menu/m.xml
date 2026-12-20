@@ -1,0 +1,2 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"><item android:title="Продукти"><menu><item android:title="Фрукти"><menu><item android:id="@+id/apple" android:title="Яблука"/></menu></item></menu></item>
+<item android:id="@+id/del" android:title="Видалити дані"/></menu>

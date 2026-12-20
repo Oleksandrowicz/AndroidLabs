@@ -1,0 +1,10 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" >
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/root" android:orientation="vertical" android:padding="16dp">
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/name"  />
+<CheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/c1" android:text="Парацетамол - 45 грн" />
+<CheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/c2" android:text="Вітамін C - 80 грн" />
+<CheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/c3" android:text="Бинт - 25 грн" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/go" android:text="До кошика" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/st"  />
+</LinearLayout>
+</ScrollView>

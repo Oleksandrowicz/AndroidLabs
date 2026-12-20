@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab8.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab8.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab3b.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab3b.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/drawable_microsoft.xml.flat",
+        "source": "com.example.labs.app-main-33:/drawable/microsoft.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab9.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab9.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/drawable_google.xml.flat",
+        "source": "com.example.labs.app-main-33:/drawable/google.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_main.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/main.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/menu_m.xml.flat",
+        "source": "com.example.labs.app-main-33:/menu/m.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab3a.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab3a.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab4.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab4.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_cart.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/cart.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab5.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab5.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab6.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab6.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab2a.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab2a.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab2b.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab2b.xml"
+    },
+    {
+        "merged": "com.example.labs.app-debug-31:/layout_lab7.xml.flat",
+        "source": "com.example.labs.app-main-33:/layout/lab7.xml"
+    }
+]

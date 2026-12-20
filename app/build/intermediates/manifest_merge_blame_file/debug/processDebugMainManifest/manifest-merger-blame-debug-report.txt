@@ -1,0 +1,152 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:app="http://schemas.android.com/apk/res-auto"
+4    package="com.example.labs"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="24"
+10        android:targetSdkVersion="34" />
+11
+12    <permission
+12-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+13        android:name="com.example.labs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+13-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+14        android:protectionLevel="signature" />
+14-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+15
+16    <uses-permission android:name="com.example.labs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+16-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+16-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+17
+18    <application
+18-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:122-854
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.0] C:\Users\miros\.gradle\caches\8.9\transforms\b203f511e6f88234a93304f4ae9934a6\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="Labs"
+22-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:135-155
+23        android:testOnly="true"
+24        android:theme="@style/T" >
+24-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:156-180
+25        <activity
+25-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:181-396
+26            android:name="com.example.labs.MainActivity"
+26-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:191-219
+27            android:exported="true" >
+27-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:220-243
+28            <intent-filter>
+28-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:244-385
+29                <action android:name="android.intent.action.MAIN" />
+29-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:259-310
+29-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:267-308
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:310-369
+31-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:320-367
+32            </intent-filter>
+33        </activity>
+34        <activity android:name="com.example.labs.Lab2aActivity" />
+34-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:396-437
+34-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:406-435
+35        <activity android:name="com.example.labs.Lab2bActivity" />
+35-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:437-478
+35-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:447-476
+36        <activity android:name="com.example.labs.Lab3aActivity" />
+36-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:478-519
+36-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:488-517
+37        <activity android:name="com.example.labs.Lab3bActivity" />
+37-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:519-560
+37-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:529-558
+38        <activity android:name="com.example.labs.Lab4Activity" />
+38-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:560-600
+38-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:570-598
+39        <activity android:name="com.example.labs.Lab5Activity" />
+39-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:600-640
+39-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:610-638
+40        <activity android:name="com.example.labs.Lab6Activity" />
+40-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:640-680
+40-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:650-678
+41        <activity android:name="com.example.labs.Lab7Activity" />
+41-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:680-720
+41-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:690-718
+42        <activity android:name="com.example.labs.Lab8Activity" />
+42-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:720-760
+42-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:730-758
+43        <activity android:name="com.example.labs.Lab9Activity" />
+43-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:760-800
+43-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:770-798
+44        <activity android:name="com.example.labs.CartActivity" />
+44-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:800-840
+44-->C:\project\AndroidLabs\app\src\main\AndroidManifest.xml:1:810-838
+45
+46        <provider
+46-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+47            android:name="androidx.startup.InitializationProvider"
+47-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+48            android:authorities="com.example.labs.androidx-startup"
+48-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+49            android:exported="false" >
+49-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+50            <meta-data
+50-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+52                android:value="androidx.startup" />
+52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\miros\.gradle\caches\8.9\transforms\061aa1b4584afb90d8d45613ef7cf7c1\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+53            <meta-data
+53-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\miros\.gradle\caches\8.9\transforms\5847ab66ef65732d3542afd6d2149bd8\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+54-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\miros\.gradle\caches\8.9\transforms\5847ab66ef65732d3542afd6d2149bd8\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+55                android:value="androidx.startup" />
+55-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\miros\.gradle\caches\8.9\transforms\5847ab66ef65732d3542afd6d2149bd8\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+56            <meta-data
+56-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+57-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+58                android:value="androidx.startup" />
+58-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+59        </provider>
+60
+61        <receiver
+61-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+62            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+62-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+63            android:directBootAware="false"
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+64            android:enabled="true"
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+65            android:exported="true"
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+66            android:permission="android.permission.DUMP" >
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+67            <intent-filter>
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+68                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+69            </intent-filter>
+70            <intent-filter>
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+71                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+72            </intent-filter>
+73            <intent-filter>
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+74                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+75            </intent-filter>
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+77                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\miros\.gradle\caches\8.9\transforms\3196a5971547b5439914a08aeac7539b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+78            </intent-filter>
+79        </receiver>
+80    </application>
+81
+82</manifest>
